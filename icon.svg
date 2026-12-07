@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Monkey Typewriter">
+  <rect width="128" height="128" rx="28" fill="#0f172a"/>
+  <!-- 吐出来的纸 -->
+  <g transform="translate(60 44) rotate(-5)">
+    <rect x="-30" y="-32" width="60" height="56" rx="4" fill="#fdfcf7"/>
+    <g stroke="#b6c0cc" stroke-width="3" stroke-linecap="round">
+      <line x1="-20" y1="-20" x2="20" y2="-20"/>
+      <line x1="-20" y1="-9" x2="20" y2="-9"/>
+      <line x1="-20" y1="2" x2="20" y2="2"/>
+      <line x1="-20" y1="13" x2="2" y2="13"/>
+    </g>
+  </g>
+  <!-- 打字机主体 -->
+  <rect x="18" y="80" width="92" height="28" rx="8" fill="#e8dcc4"/>
+  <rect x="27" y="86" width="74" height="7" rx="3.5" fill="#fffdf6"/>
+  <g fill="#5f6b7a">
+    <circle cx="33" cy="100" r="3"/>
+    <circle cx="44" cy="100" r="3"/>
+    <circle cx="55" cy="100" r="3"/>
+    <circle cx="66" cy="100" r="3"/>
+    <circle cx="77" cy="100" r="3"/>
+    <circle cx="88" cy="100" r="3"/>
+    <circle cx="97" cy="100" r="3"/>
+  </g>
+  <!-- 猴子 -->
+  <g>
+    <circle cx="99" cy="32" r="15" fill="#a97446"/>
+    <circle cx="86" cy="26" r="6" fill="#a97446"/>
+    <circle cx="112" cy="26" r="6" fill="#a97446"/>
+    <circle cx="86" cy="26" r="3.2" fill="#e6bb90"/>
+    <circle cx="112" cy="26" r="3.2" fill="#e6bb90"/>
+    <circle cx="99" cy="35" r="9.5" fill="#e6bb90"/>
+    <circle cx="95.5" cy="32.5" r="1.7" fill="#3b2a1c"/>
+    <circle cx="102.5" cy="32.5" r="1.7" fill="#3b2a1c"/>
+    <path d="M95.5 38.5q3.5 2.6 7 0" stroke="#3b2a1c" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 敲字的手 -->
+  <g fill="#a97446">
+    <circle cx="34" cy="88" r="4.5"/>
+    <circle cx="43" cy="87" r="4.5"/>
+  </g>
+</svg>

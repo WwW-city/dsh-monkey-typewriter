@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Monkey Typewriter",
+    "description": "Generates random text with a length limit, selectable charset (random / Chinese / English), custom lexicons (only-use or must-contain), and a configurable \"monkey IQ\" that controls character-to-character coherence."
+  }
+}

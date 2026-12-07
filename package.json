@@ -1,0 +1,47 @@
+{
+  "name": "dsh-monkey-typewriter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "猴子打字机：生成可限长度、限字符类型、可接自定义字库的随机字符，并用「猴子智商」控制字与字的关联度。 A monkey typewriter tool for DeepSeek Harness.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "data/*.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "random",
+    "monkey-typewriter",
+    "text-generation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WwW-city/dsh-monkey-typewriter.git"
+  },
+  "homepage": "https://github.com/WwW-city/dsh-monkey-typewriter#readme",
+  "bugs": {
+    "url": "https://github.com/WwW-city/dsh-monkey-typewriter/issues"
+  },
+  "author": "WwW-city",
+  "license": "MIT"
+}
